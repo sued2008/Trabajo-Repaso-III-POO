@@ -1,5 +1,5 @@
 public class Tarjeta extends MedioPago {
-    private final String ultimosCuatroDigitos;
+    private String ultimosCuatroDigitos;
 
     public Tarjeta(String titular, String ultimosCuatroDigitos) {
         super(titular);
@@ -9,8 +9,9 @@ public class Tarjeta extends MedioPago {
     @Override
     public void procesarPago(double monto) {
         if (esMontoValido(monto)) {
-            System.out.println("Pago con tarjeta terminada en " + ultimosCuatroDigitos
-                    + " | Titular: " + getTitular() + " | Monto: $" + monto);
+            System.out.println("Titular: " + getTitular());
+            System.out.println("Tarjeta: " + ultimosCuatroDigitos);
+            System.out.println("Pago de $" + monto);
         }
     }
 }
