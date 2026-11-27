@@ -1,13 +1,12 @@
-public class Main {
+ppublic class Main {
     public static void main(String[] args) {
-        Tarjeta tarjeta = new Tarjeta("Lucía", "0427");
-        BilleteraVirtual billetera = new BilleteraVirtual("Martín", "Billetera Demo");
+        Tarjeta tarjeta = new Tarjeta("Juan", "1234");
+        BilleteraVirtual billetera = new BilleteraVirtual("Pedro", "Mercado Pago");
 
-        tarjeta.procesarPago(4500.50);
-        billetera.procesarPago(1800);
+        tarjeta.procesarPago(5000);
+        billetera.procesarPago(2000);
 
-        System.out.println("Pruebas con montos inválidos");
         tarjeta.procesarPago(0);
-        billetera.procesarPago(-250);
+        billetera.procesarPago(-500);
     }
 }
