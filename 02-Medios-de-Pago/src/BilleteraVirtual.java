@@ -1,5 +1,5 @@
 public class BilleteraVirtual extends MedioPago {
-    private final String nombreAplicacion;
+    private String nombreAplicacion;
 
     public BilleteraVirtual(String titular, String nombreAplicacion) {
         super(titular);
@@ -9,8 +9,9 @@ public class BilleteraVirtual extends MedioPago {
     @Override
     public void procesarPago(double monto) {
         if (esMontoValido(monto)) {
-            System.out.println("Pago con billetera virtual (" + nombreAplicacion + ")"
-                    + " | Titular: " + getTitular() + " | Monto: $" + monto);
+            System.out.println("Titular: " + getTitular());
+            System.out.println("Aplicacion: " + nombreAplicacion);
+            System.out.println("Pago de $" + monto);
         }
     }
 }
