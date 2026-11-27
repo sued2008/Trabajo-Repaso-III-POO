@@ -6,7 +6,7 @@ public class Main {
         tarjeta.procesarPago(4500.50);
         billetera.procesarPago(1800);
 
-        System.out.println("\nPruebas con montos inválidos");
+        System.out.println("Pruebas con montos inválidos");
         tarjeta.procesarPago(0);
         billetera.procesarPago(-250);
     }
