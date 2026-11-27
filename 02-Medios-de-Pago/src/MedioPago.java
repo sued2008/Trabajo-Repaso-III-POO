@@ -1,5 +1,5 @@
 public class MedioPago {
-    private final String titular;
+    private String titular;
 
     public MedioPago(String titular) {
         this.titular = titular;
@@ -9,17 +9,18 @@ public class MedioPago {
         return titular;
     }
 
-    public void procesarPago(double monto) {
-        if (esMontoValido(monto)) {
-            System.out.println("Procesando pago por $" + monto);
+    protected boolean esMontoValido(double monto) {
+        if (monto > 0 && Double.isFinite(monto)) {
+            return true;
         }
+
+        System.out.println("Monto invalido");
+        return false;
     }
 
-    protected final boolean esMontoValido(double monto) {
-        if (!Double.isFinite(monto) || monto <= 0) {
-            System.out.println("El monto debe ser un número mayor que cero.");
-            return false;
+    public void procesarPago(double monto) {
+        if (esMontoValido(monto)) {
+            System.out.println("Pago de $" + monto);
         }
-        return true;
     }
 }
