@@ -1,5 +1,5 @@
 public class MaterialDigital {
-    private final String titulo;
+    private String titulo;
 
     public MaterialDigital(String titulo) {
         this.titulo = titulo;
@@ -10,6 +10,6 @@ public class MaterialDigital {
     }
 
     public void mostrarDescripcion() {
-        System.out.println("Material disponible en la biblioteca digital");
+        System.out.println("Material digital");
     }
 }
